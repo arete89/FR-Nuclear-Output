@@ -1,0 +1,9 @@
+# generated output
+french_nuclear.png
+
+# secrets / local env
+.env
+
+__pycache__/
+.venv/
+.DS_Store
